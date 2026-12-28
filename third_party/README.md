@@ -8,4 +8,3 @@ SceneSeek 自有代码和第三方模型、库及媒体分别遵守各自许可�
 - Pose Landmarker / EfficientDet Lite0 模型为官方 MediaPipe 模型；原 APK 包含上述资源和许可，构建时下载或从原 APK 校验提取。
 - Qwen3-VL 模型单独获取，适用对应模型卡许可。
 - Youku 数据集 CC BY-NC-SA 4.0，训练数据不随仓库发布。
-- 公开视频 CC BY-SA 3.0（见 examples/README.md），不适用代码许可证。

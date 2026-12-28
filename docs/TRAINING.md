@@ -19,4 +19,4 @@ python -m unittest benchmark.test_quality_gate benchmark.test_train_temporal ben
 
 历史开发回放中，32 条中文验收的 0.3.5 双表述复核保持 17 个确认命中，确认误报由 18 至 14；这只是该回放的精度/待确认取舍，不是通用准确率。0.3.7 自适应采样在 7 条短片查询、6 个参考事件中，确认命中由旧粗搜 3 至 5；长片报告只模拟抽帧覆盖机会。原始完整云端报告、最终训练权重未从删除目录中找回，不宣称独立复现了这些数字，不发布私有数据。
 
-开发基线媒体下载地址见 [examples/README.md](../examples/README.md)，将原始授权素材分别放入 benchmark/media/espresso.ogv 和 crew1.webm。其他试验需要自己提供合规原片和标注。
+开发基线与其他试验请自行准备合规原片和标注；视频数据不随仓库分发。历史基线素材来源：Rosatrieu 的 [Espresso video](https://commons.wikimedia.org/wiki/File:Espresso_video.ogv)（CC BY-SA 3.0）及 NASA 的 [Crew-1 launch](https://commons.wikimedia.org/wiki/File:Liftoff_of_NASA%27s_SpaceX_Crew-1_Mission.webm)（来源页标注美国公有领域）。

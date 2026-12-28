@@ -16,25 +16,6 @@
 - 自适应抽帧：短片密集搜索，长片减少初筛帧数；候选边界再细查。支持本机模型推理、查询与视频时间戳对齐。
 - 可选的标注工作台、冻结特征训练、时序定位与重排实验源代码。
 
-## 示例
-
-![咖啡视频示例](examples/espresso-preview.jpg)
-
-输入：「找出从上往下拍白色杯子里已经盛有浓缩咖啡的镜头，每次出现都单独返回。」
-
-历史电脑端实测返回：
-
-| 片段 | 开始 | 结束 |
-| --- | --- | --- |
-| 1 | 00:02.269 | 00:04.396 |
-| 2 | 00:43.510 | 00:46.405 |
-
-[输入视频](examples/espresso-input.compact.mp4) · [结果片段 1](examples/espresso-match-01.compact.mp4) · [结果片段 2](examples/espresso-match-02.compact.mp4) · [JSON](examples/espresso-result.json)。
-
-高清视频：[原片](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/espresso-input.mp4) · [结果 1](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/espresso-match-01.mp4) · [结果 2](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/espresso-match-02.mp4)。
-
-示例为原素材静音转码及历史预测区间裁剪，不是新一轮模型推理。素材作者 Rosatrieu，CC BY-SA 3.0，详见 [示例许可](examples/README.md)。
-
 ## Android 手机直接安装
 
 1. 下载 [SceneSeek-0.3.7-Offline.apk](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/SceneSeek-0.3.7-Offline.apk)（约 486 MiB），或访问 [v0.3.7 Release](https://github.com/jsngsxh/SceneSeek/releases/tag/v0.3.7)。原 APK 的签名及 GitHub 服务端 SHA-256 均已校验。
@@ -101,6 +82,6 @@ Research 标注 → 缓存冻结特征 → 岭回归重排 / 时序逻辑回归 
 
 ## 公开范围与局限
 
-本仓库整理了历史原始源码、公开示例和可复现训练代码；原 APK 已找回并在 v0.3.7 Release 发布。恢复后的源码经过单元测试；原实验用私有原片、账号、密钥、未确认再分发权的训练数据与未找回的云端权重均不公开。0.3.7 只依据视频画面，不能保证复杂因果、声音查询、极短动作或所有题材的准确性；长视频的采样间隔可能漏过短事件。
+本仓库整理了历史原始源码和可复现训练代码；原 APK 已找回并在 v0.3.7 Release 发布。恢复后的源码经过单元测试；原实验用私有原片、账号、密钥、未确认再分发权的训练数据与未找回的云端权重均不公开。0.3.7 只依据视频画面，不能保证复杂因果、声音查询、极短动作或所有题材的准确性；长视频的采样间隔可能漏过短事件。
 
 [技术文档](docs/TECHNICAL.md) · [训练/评测](docs/TRAINING.md) · [构建和验证](docs/BUILD.md) · [第三方许可](third_party/README.md)
