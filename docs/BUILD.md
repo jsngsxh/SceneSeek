@@ -11,7 +11,7 @@ cd android
 ./gradlew :app:assembleDebug
 ```
 
-如只需要原版 App，无须重新构建；APK 附件待发布，请关注 Releases。
+如只需要原版 App，无须重新构建；从 [v0.3.7 Releases](https://github.com/jsngsxh/SceneSeek/releases/tag/v0.3.7) 下载安装，GitHub 返回的 SHA-256 已确认与本地原 APK 完全一致。
 
 运行 Java 纯逻辑测试（根目录）：
 
