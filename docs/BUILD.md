@@ -11,7 +11,7 @@ cd android
 ./gradlew :app:assembleDebug
 ```
 
-如只需要原版 App，无须重新构建，直接用 Releases 中的 APK。
+如只需要原版 App，无须重新构建；APK 附件待发布，请关注 Releases。
 
 运行 Java 纯逻辑测试（根目录）：
 

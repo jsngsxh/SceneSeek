@@ -7,3 +7,5 @@
 - 另一个开发原视频 NASA Crew-1（原页面标注美国公有领域）：https://commons.wikimedia.org/wiki/File:Liftoff_of_NASA%27s_SpaceX_Crew-1_Mission.webm 。不随本仓库分发，原始开发评估需要自行准备媒体文件。
 
 `benchmark/media/fixture.mp4` 是独立程序生成的纯色测试视频，不是实验样本。
+
+仓库中的 .compact.mp4 是便于 GitHub 浏览的 480×270 静音预览版。

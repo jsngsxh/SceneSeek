@@ -6,7 +6,7 @@
 ![Version](https://img.shields.io/badge/release-v0.3.7-blue)
 ![Local inference](https://img.shields.io/badge/inference-local-green)
 
-[Android 安装包（Release）](https://github.com/jsngsxh/SceneSeek/releases/tag/v0.3.7) · [电脑端使用](#电脑端linuxmacoswindows) · [技术细节](docs/TECHNICAL.md) · [训练与评测](docs/TRAINING.md) · [英文简介](README.en.md)
+[Android 安装包（Releases）](https://github.com/jsngsxh/SceneSeek/releases) · [电脑端使用](#电脑端linuxmacoswindows) · [技术细节](docs/TECHNICAL.md) · [训练与评测](docs/TRAINING.md) · [英文简介](README.en.md)
 
 ## 功能介绍
 
@@ -29,13 +29,13 @@
 | 1 | 00:02.269 | 00:04.396 |
 | 2 | 00:43.510 | 00:46.405 |
 
-[输入视频](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/espresso-input.mp4) · [结果片段 1](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/espresso-match-01.mp4) · [结果片段 2](https://github.com/jsngsxh/SceneSeek/releases/download/v0.3.7/espresso-match-02.mp4) · [JSON](examples/espresso-result.json)。
+[输入视频](examples/espresso-input.compact.mp4) · [结果片段 1](examples/espresso-match-01.compact.mp4) · [结果片段 2](examples/espresso-match-02.compact.mp4) · [JSON](examples/espresso-result.json)。
 
 示例为原素材静音转码及历史预测区间裁剪，不是新一轮模型推理。素材作者 Rosatrieu，CC BY-SA 3.0，详见 [示例许可](examples/README.md)。
 
 ## Android 手机直接安装
 
-1. 在 [Releases](https://github.com/jsngsxh/SceneSeek/releases/tag/v0.3.7) 下载原始 **SceneSeek-0.3.7-Offline.apk**（约 486 MiB）。
+1. 原始 **SceneSeek-0.3.7-Offline.apk**（约 486 MiB）已校验；请关注 [Releases](https://github.com/jsngsxh/SceneSeek/releases) 中的安装包附件（附件发布尚待完成）。
 2. 支持 Android 10+、ARM64（arm64-v8a）。确保有至少约 1.5 GB 空闲存储；首次搜索会解包模型，耗时因手机而异。允许浏览器/文件管理器安装未知来源应用后安装。
 3. 打开 App → 从相册选视频 → 输入描述 → 搜索 → 选中结果预览 → 手调边界 → 导出。
 4. APK 为原开发版 debug 签名；非应用商店发布，系统出现常规安装提示属正常。先核对 SHA-256。此签名只用于历史测试版，不代表生产密钥。
@@ -99,6 +99,6 @@ Research 标注 → 缓存冻结特征 → 岭回归重排 / 时序逻辑回归 
 
 ## 公开范围与局限
 
-本仓库整理了历史原始源码、原 APK、公开示例和可复现训练代码。恢复后的源码经过单元测试；原实验用私有原片、账号、密钥、未确认再分发权的训练数据与未找回的云端权重均不公开。0.3.7 只依据视频画面，不能保证复杂因果、声音查询、极短动作或所有题材的准确性；长视频的采样间隔可能漏过短事件。
+本仓库整理了历史原始源码、公开示例和可复现训练代码；原 APK 已找回，附件待发布。恢复后的源码经过单元测试；原实验用私有原片、账号、密钥、未确认再分发权的训练数据与未找回的云端权重均不公开。0.3.7 只依据视频画面，不能保证复杂因果、声音查询、极短动作或所有题材的准确性；长视频的采样间隔可能漏过短事件。
 
 [技术文档](docs/TECHNICAL.md) · [训练/评测](docs/TRAINING.md) · [构建和验证](docs/BUILD.md) · [第三方许可](third_party/README.md)

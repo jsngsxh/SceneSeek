@@ -18,3 +18,4 @@ benchmark/media/*
 examples/*.mp4
 
 outputs/
+!examples/*.compact.mp4
