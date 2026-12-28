@@ -1,0 +1,9 @@
+*
+!.dockerignore
+!Dockerfile
+!railway-start.sh
+!server.mjs
+!translate.py
+!translation-model.py
+!public/
+!public/**

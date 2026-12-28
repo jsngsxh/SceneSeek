@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111512">
+  <title>SceneSeek 标注工作台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" type="module"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="/" aria-label="SceneSeek 标注工作台">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span><strong>SceneSeek</strong><span class="brand-divider">/</span><span class="brand-label">标注工作台</span></span>
+      </a>
+      <nav aria-label="工作台">
+        <a href="/" id="submit-nav">标注提交</a>
+        <a href="/admin" id="admin-nav">接收后台</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main"></main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript>请在浏览器中启用 JavaScript 后使用工作台。</noscript>
+</body>
+</html>

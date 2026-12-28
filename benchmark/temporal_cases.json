@@ -1,0 +1,18 @@
+{
+  "sources": [
+    {"id": "espresso", "group": "espresso", "path": "benchmark/media/espresso.ogv"},
+    {"id": "crew1", "group": "crew1", "path": "benchmark/media/crew1.webm"},
+    {"id": "vlog", "group": "vlog", "local_file": "065f9ea31233503cc006f02328083537.mp4"},
+    {"id": "animation", "group": "espresso", "path": ".runtime/offline/SceneSeek-Animation-Boundary-Test.mp4"},
+    {"id": "basketball", "group": "basketball", "local_file": "4a231dbd718fe3b29b1f60dec898062f.mp4"},
+    {"id": "sun", "group": "sun", "local_file": "10b8a3741de2b62563a95c1cc9f30f47.mp4"}
+  ],
+  "extra_cases": [
+    {"id": "vlog-meal", "source": "vlog", "query": "找出他吃饭的片段", "expected_ms": [[81031, 99636]]},
+    {"id": "animation", "source": "animation", "query": "找出动画片段", "expected_ms": [[12000, 29000]]}
+  ],
+  "audit_cases": [
+    {"id": "basketball", "source": "basketball"},
+    {"id": "sun", "source": "sun"}
+  ]
+}

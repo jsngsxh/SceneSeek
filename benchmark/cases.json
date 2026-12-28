@@ -1,0 +1,32 @@
+[
+  {
+    "id": "espresso-cup-overhead",
+    "video": "media/espresso.ogv",
+    "query": "找出从上往下拍白色杯子里已经盛有浓缩咖啡的镜头，每次出现都单独返回。",
+    "expected_ms": [[2100, 5250], [43500, 47000]]
+  },
+  {
+    "id": "espresso-tamp",
+    "video": "media/espresso.ogv",
+    "query": "找出咖啡师用压粉锤压实手柄里的咖啡粉的过程。",
+    "expected_ms": [[28000, 32900]]
+  },
+  {
+    "id": "espresso-no-latte-art",
+    "video": "media/espresso.ogv",
+    "query": "找出有人往咖啡里倒牛奶，做出拉花图案的片段。",
+    "expected_ms": []
+  },
+  {
+    "id": "crew1-liftoff",
+    "video": "media/crew1.webm",
+    "query": "找出火箭从底部明显点火到离开发射架、上升清楚可见的完整一段。",
+    "expected_ms": [[13300, 22500]]
+  },
+  {
+    "id": "crew1-no-booster-separation",
+    "video": "media/crew1.webm",
+    "query": "找出两个侧面助推器从火箭上分离飞开的过程。",
+    "expected_ms": []
+  }
+]

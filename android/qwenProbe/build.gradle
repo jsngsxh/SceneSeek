@@ -1,0 +1,47 @@
+plugins {
+    id "com.android.application" version "8.10.1"
+}
+
+def runtimeDirectory = rootProject.file("../.runtime/android-qwen/probe")
+def uiTestBuild = project.hasProperty("qwenProbeUiTest")
+
+android {
+    namespace "app.sceneseek.qwenprobe"
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "app.sceneseek.qwenprobe"
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName "0.1"
+        if (!uiTestBuild) {
+            ndk { abiFilters "arm64-v8a" }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    sourceSets.main.res.srcDir(rootProject.file("app/src/main/res"))
+    if (!uiTestBuild) {
+        sourceSets.main.jniLibs.srcDir(new File(runtimeDirectory, "libs"))
+        sourceSets.main.assets.srcDir(new File(runtimeDirectory, "assets"))
+    }
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+            keepDebugSymbols += ["**/*.so"]
+        }
+    }
+}
+
+tasks.named("preBuild") {
+    doFirst {
+        if (!uiTestBuild && !new File(runtimeDirectory, "libs/arm64-v8a/libsceneseek_qwen_probe.so").isFile()) {
+            throw new GradleException("Run bash scripts/prepare-qwen-probe-runtime.sh before building the probe.")
+        }
+    }
+}

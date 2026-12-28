@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SceneSeek</string>
+    <string name="source_duration">原片 %1$s</string>
+</resources>

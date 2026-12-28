@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.SceneSeek" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#9EEADB</item>
+        <item name="android:windowBackground">#0F1319</item>
+        <item name="android:statusBarColor">#0F1319</item>
+        <item name="android:navigationBarColor">#0F1319</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
